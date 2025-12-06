@@ -1,0 +1,18 @@
+[package]
+name = "ephemeral_vault"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-lang = "0.29"
+anchor-spl = "0.29"
+solana-program = "1.18"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "ephemeral_vault"
+
+[profile.release]
+overflow-checks = true
+lto = true
+codegen-units = 1

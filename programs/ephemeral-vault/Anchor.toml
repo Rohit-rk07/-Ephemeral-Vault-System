@@ -1,0 +1,28 @@
+[package]
+name = "ephemeral_vault"
+version = "0.1.0"
+description = "Solana ephemeral vault system for gasless trading sessions"
+edition = "2021"
+
+[program]
+ephemeral-vault = "hx2UZuCvJAu652Yp4zTuCceZZgQ9xtmcdGrMYVDDsDd"
+
+[features]
+seeds = false
+init-if-needed = false
+
+[programs.localnet]
+ephemeral-vault = "hx2UZuCvJAu652Yp4zTuCceZZgQ9xtmcdGrMYVDDsDd"
+
+[programs.devnet]
+ephemeral-vault = "hx2UZuCvJAu652Yp4zTuCceZZgQ9xtmcdGrMYVDDsDd"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/anchor/releases/download/v0.29.0/anchor.so"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "anchor test"

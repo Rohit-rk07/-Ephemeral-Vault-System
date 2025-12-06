@@ -1,0 +1,27 @@
+# Rust
+/target/
+/backend/target/
+/programs/*/target/
+Cargo.lock
+
+# Backend env and secrets
+backend/.env
+.env
+
+# Solana validator / ledger
+test-ledger/
+*.anchor/
+*.so
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
